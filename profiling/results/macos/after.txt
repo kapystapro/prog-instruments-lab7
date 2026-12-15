@@ -1,0 +1,62 @@
+         368783 function calls in 0.100 seconds
+
+   Ordered by: cumulative time
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.017    0.017    0.100    0.100 parser.py:58(parse_catalog)
+    10000    0.014    0.000    0.069    0.000 parser.py:28(extract_fields)
+    39729    0.028    0.000    0.028    0.000 {method 'findall' of 're.Pattern' objects}
+    39729    0.009    0.000    0.019    0.000 parser.py:17(clean_text)
+     9551    0.003    0.000    0.010    0.000 parser.py:48(build_row)
+    39729    0.007    0.000    0.007    0.000 {method 'fullmatch' of 're.Pattern' objects}
+     9551    0.004    0.000    0.007    0.000 parser.py:42(normalize_price)
+    39729    0.004    0.000    0.004    0.000 {method 'split' of 'str' objects}
+    39729    0.003    0.000    0.003    0.000 {method 'join' of 'str' objects}
+     3743    0.002    0.000    0.002    0.000 {method 'sub' of 're.Pattern' objects}
+     2314    0.000    0.000    0.002    0.000 __init__.py:122(unescape)
+    28653    0.002    0.000    0.002    0.000 {method 'replace' of 'str' objects}
+     9551    0.001    0.000    0.002    0.000 __init__.py:1498(debug)
+    39731    0.002    0.000    0.002    0.000 {built-in method builtins.len}
+    13743    0.001    0.000    0.001    0.000 {method 'group' of 're.Match' objects}
+     9551    0.001    0.000    0.001    0.000 {method 'capitalize' of 'str' objects}
+     3743    0.001    0.000    0.001    0.000 __init__.py:91(_replace_charref)
+     9551    0.001    0.000    0.001    0.000 {method 'add' of 'set' objects}
+    10000    0.001    0.000    0.001    0.000 {method 'append' of 'list' objects}
+    10002    0.001    0.000    0.001    0.000 __init__.py:1765(isEnabledFor)
+      449    0.000    0.000    0.000    0.000 __init__.py:1522(warning)
+        1    0.000    0.000    0.000    0.000 {method 'disable' of '_lsprof.Profiler' objects}
+        2    0.000    0.000    0.000    0.000 __init__.py:1510(info)
+        1    0.000    0.000    0.000    0.000 {method 'finditer' of 're.Pattern' objects}
+
+
+         368783 function calls in 0.100 seconds
+
+   Ordered by: internal time
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+    39729    0.028    0.000    0.028    0.000 {method 'findall' of 're.Pattern' objects}
+        1    0.017    0.017    0.100    0.100 parser.py:58(parse_catalog)
+    10000    0.014    0.000    0.069    0.000 parser.py:28(extract_fields)
+    39729    0.009    0.000    0.019    0.000 parser.py:17(clean_text)
+    39729    0.007    0.000    0.007    0.000 {method 'fullmatch' of 're.Pattern' objects}
+     9551    0.004    0.000    0.007    0.000 parser.py:42(normalize_price)
+    39729    0.004    0.000    0.004    0.000 {method 'split' of 'str' objects}
+    39729    0.003    0.000    0.003    0.000 {method 'join' of 'str' objects}
+     9551    0.003    0.000    0.010    0.000 parser.py:48(build_row)
+    28653    0.002    0.000    0.002    0.000 {method 'replace' of 'str' objects}
+    39731    0.002    0.000    0.002    0.000 {built-in method builtins.len}
+     3743    0.002    0.000    0.002    0.000 {method 'sub' of 're.Pattern' objects}
+    13743    0.001    0.000    0.001    0.000 {method 'group' of 're.Match' objects}
+     9551    0.001    0.000    0.002    0.000 __init__.py:1498(debug)
+     9551    0.001    0.000    0.001    0.000 {method 'capitalize' of 'str' objects}
+     9551    0.001    0.000    0.001    0.000 {method 'add' of 'set' objects}
+    10000    0.001    0.000    0.001    0.000 {method 'append' of 'list' objects}
+     3743    0.001    0.000    0.001    0.000 __init__.py:91(_replace_charref)
+    10002    0.001    0.000    0.001    0.000 __init__.py:1765(isEnabledFor)
+     2314    0.000    0.000    0.002    0.000 __init__.py:122(unescape)
+      449    0.000    0.000    0.000    0.000 __init__.py:1522(warning)
+        1    0.000    0.000    0.000    0.000 {method 'disable' of '_lsprof.Profiler' objects}
+        2    0.000    0.000    0.000    0.000 __init__.py:1510(info)
+        1    0.000    0.000    0.000    0.000 {method 'finditer' of 're.Pattern' objects}
+
+
