@@ -4,7 +4,7 @@ import logging
 from decimal import Decimal
 from html import unescape
 
-from .patterns import CARD, FIELD_SPECS, SPACE, TAG
+from .patterns import CARD, FIELD_SPECS, TAG
 
 
 logger = logging.getLogger(__name__)
@@ -16,7 +16,13 @@ class InvalidCard(ValueError):
 
 def clean_text(value: str) -> str:
     """Remove inline tags, decode HTML entities and normalize whitespace."""
-    return SPACE.sub(" ", unescape(TAG.sub("", value))).strip()
+    # Most fields contain plain text; avoid regex and entity decoding when unused.
+    if "<" in value:
+        value = TAG.sub("", value)
+    if "&" in value:
+        value = unescape(value)
+    # str.split() without a separator uses Unicode whitespace, like re \s.
+    return " ".join(value.split())
 
 
 def extract_fields(body: str) -> dict[str, str]:

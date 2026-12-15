@@ -1,0 +1,60 @@
+         444498 function calls in 0.284 seconds
+
+   Ordered by: cumulative time
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.041    0.041    0.284    0.284 parser.py:52(parse_catalog)
+    10000    0.030    0.000    0.204    0.000 parser.py:22(extract_fields)
+    39729    0.026    0.000    0.083    0.000 parser.py:17(clean_text)
+    39729    0.072    0.000    0.072    0.000 {method 'findall' of 're.Pattern' objects}
+    81772    0.043    0.000    0.047    0.000 {method 'sub' of 're.Pattern' objects}
+     9551    0.005    0.000    0.023    0.000 parser.py:42(build_row)
+    39729    0.016    0.000    0.016    0.000 {method 'fullmatch' of 're.Pattern' objects}
+     9551    0.010    0.000    0.016    0.000 parser.py:36(normalize_price)
+    39729    0.005    0.000    0.012    0.000 __init__.py:122(unescape)
+    13743    0.010    0.000    0.010    0.000 {method 'group' of 're.Match' objects}
+    28653    0.006    0.000    0.006    0.000 {method 'replace' of 'str' objects}
+    39729    0.005    0.000    0.005    0.000 {method 'strip' of 'str' objects}
+     3743    0.003    0.000    0.004    0.000 __init__.py:91(_replace_charref)
+     9551    0.002    0.000    0.004    0.000 __init__.py:1498(debug)
+    39731    0.003    0.000    0.003    0.000 {built-in method builtins.len}
+     9551    0.002    0.000    0.002    0.000 {method 'capitalize' of 'str' objects}
+    10000    0.001    0.000    0.001    0.000 {method 'append' of 'list' objects}
+    10002    0.001    0.000    0.001    0.000 __init__.py:1765(isEnabledFor)
+     9551    0.001    0.000    0.001    0.000 {method 'add' of 'set' objects}
+      449    0.000    0.000    0.000    0.000 __init__.py:1522(warning)
+        1    0.000    0.000    0.000    0.000 {method 'disable' of '_lsprof.Profiler' objects}
+        2    0.000    0.000    0.000    0.000 __init__.py:1510(info)
+        1    0.000    0.000    0.000    0.000 {method 'finditer' of 're.Pattern' objects}
+
+
+         444498 function calls in 0.284 seconds
+
+   Ordered by: internal time
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+    39729    0.072    0.000    0.072    0.000 {method 'findall' of 're.Pattern' objects}
+    81772    0.043    0.000    0.047    0.000 {method 'sub' of 're.Pattern' objects}
+        1    0.041    0.041    0.284    0.284 parser.py:52(parse_catalog)
+    10000    0.030    0.000    0.204    0.000 parser.py:22(extract_fields)
+    39729    0.026    0.000    0.083    0.000 parser.py:17(clean_text)
+    39729    0.016    0.000    0.016    0.000 {method 'fullmatch' of 're.Pattern' objects}
+    13743    0.010    0.000    0.010    0.000 {method 'group' of 're.Match' objects}
+     9551    0.010    0.000    0.016    0.000 parser.py:36(normalize_price)
+    28653    0.006    0.000    0.006    0.000 {method 'replace' of 'str' objects}
+     9551    0.005    0.000    0.023    0.000 parser.py:42(build_row)
+    39729    0.005    0.000    0.005    0.000 {method 'strip' of 'str' objects}
+    39729    0.005    0.000    0.012    0.000 __init__.py:122(unescape)
+     3743    0.003    0.000    0.004    0.000 __init__.py:91(_replace_charref)
+    39731    0.003    0.000    0.003    0.000 {built-in method builtins.len}
+     9551    0.002    0.000    0.004    0.000 __init__.py:1498(debug)
+     9551    0.002    0.000    0.002    0.000 {method 'capitalize' of 'str' objects}
+    10000    0.001    0.000    0.001    0.000 {method 'append' of 'list' objects}
+    10002    0.001    0.000    0.001    0.000 __init__.py:1765(isEnabledFor)
+     9551    0.001    0.000    0.001    0.000 {method 'add' of 'set' objects}
+      449    0.000    0.000    0.000    0.000 __init__.py:1522(warning)
+        1    0.000    0.000    0.000    0.000 {method 'disable' of '_lsprof.Profiler' objects}
+        1    0.000    0.000    0.000    0.000 {method 'finditer' of 're.Pattern' objects}
+        2    0.000    0.000    0.000    0.000 __init__.py:1510(info)
+
+
