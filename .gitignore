@@ -9,3 +9,6 @@ logs/
 .coverage.*
 coverage.xml
 htmlcov/
+
+# Machine-specific reruns of the profiling experiment
+profiling/local_results/
